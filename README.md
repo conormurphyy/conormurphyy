@@ -18,8 +18,7 @@
   "name": "Conor Murphy",
   "location": "Ireland",
   "education": "BSc (Hons) Software Development @ DkIT (Year 3)",
-  "focus": ["Full-Stack Web", "IoT / Embedded", "Mobile"],
-  "status": "Open to 15-week placement (Jan 2027)"
+  "focus": ["Full-Stack Dev", "Frontend", "UX/UI"],
 }
 ```
 
@@ -31,19 +30,19 @@
 
   <br /><br />
 
-  <!-- Animated Contribution Snake (enabled by workflow below) -->
+  <!-- Animated Contribution Snake -->
   <img src="https://raw.githubusercontent.com/conormurphyy/conormurphyy/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
 
   <br /><br />
 
   <!-- Live Contribution Activity Wave Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=conormurphyy&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" alt="Activity Graph" width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=conormurphyy&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" alt="Activity Graph" width="100%" />
 
   <br /><br />
 
   <!-- Streak & Language Breakdown -->
   <img height="165" src="https://streak-stats.demolab.com/?user=conormurphyy&theme=tokyonight&background=0d1117&hide_border=true" alt="GitHub Streak" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=conormurphyy&layout=compact&theme=tokyonight&bg_color=0d1117&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=conormurphyy&layout=compact&theme=tokyonight&bg_color=0d1117&hide_border=true" alt="Top Languages" />
 
   <br /><br />
 
